@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FinControl — painel de controle financeiro pessoal.">
+  <title>FinControl | Painel financeiro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen">
+  <div class="app-shell flex min-h-screen">
+    <aside class="sidebar flex flex-col bg-white">
+      <a class="brand flex items-center font-bold" href="#" aria-label="FinControl início">
+        <span class="brand-mark">F</span><span>Fin<span class="brand-light">Control</span></span>
+      </a>
+      <div class="profile-switch flex items-center rounded-xl">
+        <div class="profile-avatar">LM</div>
+        <div><strong>Meu espaço</strong><small>Perfil pessoal</small></div>
+        <span class="chevron">⌄</span>
+      </div>
+      <p class="nav-label">MENU PRINCIPAL</p>
+      <nav class="nav-list grid gap-1" aria-label="Menu principal">
+        <a class="nav-link active" href="#"><span class="nav-icon">▦</span>Visão geral</a>
+        <a class="nav-link" href="#"><span class="nav-icon">⇄</span>Transações</a>
+        <a class="nav-link" href="#"><span class="nav-icon">▤</span>Contas e cartões</a>
+        <a class="nav-link" href="#"><span class="nav-icon">◷</span>Planejamento</a>
+        <a class="nav-link" href="#"><span class="nav-icon">↗</span>Investimentos</a>
+        <a class="nav-link" href="#"><span class="nav-icon">◎</span>Metas financeiras</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Organize seu futuro</strong>
+          <p>Pequenos passos hoje fazem diferença amanhã.</p>
+        </div>
+        <a class="nav-link" href="#"><span class="nav-icon">⚙</span>Configurações</a>
+        <div class="user-row"><div class="user-avatar">LM</div><div><strong>Laís Monteiro</strong><small>Conta pessoal</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content w-full">
+      <header class="topbar flex items-center justify-between">
+        <div class="mobile-brand"><span class="brand-mark">F</span> FinControl</div>
+        <div class="breadcrumb">Painel <span>/</span> <strong>Visão geral</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" aria-label="Notificações">♧<i></i></button>
+          <div class="top-avatar">LM</div>
+        </div>
+      </header>
+
+      <section class="welcome-row flex items-center justify-between">
+        <div><p class="eyebrow">RESUMO FINANCEIRO · DEZEMBRO DE 2026</p><h1>Olá, Laís <span>✦</span></h1><p class="muted">Aqui está o resumo da sua vida financeira.</p></div>
+        <button class="period-button">Este mês <span>⌄</span></button>
+      </section>
+
+      <section class="summary-grid grid gap-4" aria-label="Resumo financeiro">
+        <article class="summary-card balance-card rounded-xl">
+          <div class="card-top"><span>Saldo total</span><span class="round-icon">◉</span></div>
+          <div class="balance-value">R$ 18.450,80</div>
+          <div class="card-foot"><span class="trend positive">↗ 8,2%</span><span> em relação ao mês passado</span></div>
+          <div class="balance-decoration"></div>
+        </article>
+        <article class="summary-card rounded-xl bg-white">
+          <div class="card-top"><span>Receitas</span><span class="metric-icon income">↙</span></div>
+          <div class="metric-value">R$ 6.800,00</div>
+          <div class="card-foot"><span class="trend positive">↗ 5,4%</span><span> vs. mês anterior</span></div>
+          <div class="mini-line income-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="summary-card rounded-xl bg-white">
+          <div class="card-top"><span>Despesas</span><span class="metric-icon expense">↗</span></div>
+          <div class="metric-value">R$ 3.245,60</div>
+          <div class="card-foot"><span class="trend negative">↗ 2,1%</span><span> vs. mês anterior</span></div>
+          <div class="mini-line expense-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+      </section>
+
+      <section class="content-grid grid gap-4">
+        <article class="panel chart-panel rounded-xl bg-white">
+          <div class="panel-heading"><div><h2>Fluxo financeiro</h2><p class="muted">Acompanhe suas entradas e saídas</p></div><button class="select-button">Últimos 7 meses⌄</button></div>
+          <div class="chart-legend"><span><i class="legend-dot blue"></i>Receitas</span><span><i class="legend-dot lilac"></i>Despesas</span></div>
+          <div class="chart-area">
+            <div class="y-labels"><span>8 mil</span><span>6 mil</span><span>4 mil</span><span>2 mil</span><span>0</span></div>
+            <div class="chart-main">
+              <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="bars">
+                <div class="bar-group"><b style="height:62%"></b><i style="height:34%"></i><small>Jun</small></div>
+                <div class="bar-group"><b style="height:78%"></b><i style="height:42%"></i><small>Jul</small></div>
+                <div class="bar-group"><b style="height:55%"></b><i style="height:30%"></i><small>Ago</small></div>
+                <div class="bar-group"><b style="height:88%"></b><i style="height:48%"></i><small>Set</small></div>
+                <div class="bar-group"><b style="height:70%"></b><i style="height:38%"></i><small>Out</small></div>
+                <div class="bar-group"><b style="height:95%"></b><i style="height:45%"></i><small>Nov</small></div>
+                <div class="bar-group"><b style="height:82%"></b><i style="height:40%"></i><small>Dez</small></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel goal-panel rounded-xl bg-white">
+          <div class="panel-heading"><div><h2>Meta financeira</h2><p class="muted">Sua próxima conquista</p></div><span class="dots">•••</span></div>
+          <div class="goal-art"><div class="goal-circle"><span>✦</span></div><div class="goal-spark">✧</div></div>
+          <h3>Reserva de emergência</h3>
+          <p class="muted goal-description">Continue assim! Você está mais perto do seu objetivo.</p>
+          <div class="goal-amount"><strong>R$ 7.500</strong><span>de R$ 10.000</span></div>
+          <div class="progress-track"><div class="progress-fill"></div></div>
+          <div class="goal-foot"><span>75% concluído</span><strong>R$ 2.500 restantes</strong></div>
+        </article>
+      </section>
+
+      <section class="bottom-grid grid gap-4">
+        <article class="panel transactions-panel rounded-xl bg-white">
+          <div class="panel-heading"><div><h2>Transações recentes</h2><p class="muted">Suas últimas movimentações</p></div><a class="view-all" href="#">Ver todas →</a></div>
+          <div class="transaction-list">
+            <div class="transaction"><div class="transaction-icon food">☕</div><div class="transaction-info"><strong>Mercado e alimentação</strong><small>Alimentação · Hoje, 09:42</small></div><b class="amount negative-amount">- R$ 186,50</b></div>
+            <div class="transaction"><div class="transaction-icon salary">↙</div><div class="transaction-info"><strong>Salário</strong><small>Renda · 05 dez, 08:00</small></div><b class="amount positive-amount">+ R$ 6.800,00</b></div>
+            <div class="transaction"><div class="transaction-icon home">⌂</div><div class="transaction-info"><strong>Conta de energia</strong><small>Moradia · 04 dez, 14:15</small></div><b class="amount negative-amount">- R$ 142,90</b></div>
+            <div class="transaction"><div class="transaction-icon transport">↗</div><div class="transaction-info"><strong>Transporte</strong><small>Mobilidade · 03 dez, 18:20</small></div><b class="amount negative-amount">- R$ 68,40</b></div>
+          </div>
+        </article>
+
+        <article class="panel card-panel rounded-xl bg-white">
+          <div class="panel-heading"><div><h2>Cartão de crédito</h2><p class="muted">Resumo da fatura atual</p></div><span class="card-brand">VISA</span></div>
+          <div class="credit-card">
+            <div class="credit-top"><span>FINCONTROL</span><span>•••</span></div>
+            <div class="chip"></div><div class="card-number">•••• &nbsp;•••• &nbsp;•••• &nbsp; 4829</div>
+            <div class="credit-bottom"><span>LAÍS MONTEIRO</span><span>VISA</span></div>
+          </div>
+          <div class="invoice-row"><span>Fatura atual</span><strong>R$ 1.284,90</strong></div>
+          <div class="invoice-row"><span>Vencimento</span><strong>18 dez 2026</strong></div>
+          <div class="invoice-progress"><span></span></div>
+          <p class="invoice-caption">Limite utilizado: R$ 1.284,90 de R$ 5.000,00</p>
+        </article>
+      </section>
+      <footer class="footer">© 2026 FinControl. Controle suas finanças com clareza.</footer>
+    </main>
+  </div>
+</body>
+</html>
