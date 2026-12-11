@@ -2,18 +2,18 @@
 
 Projeto acadêmico desenvolvido para a atividade FIAP de HTML, CSS e Tailwind CSS.
 
+## Acessar o projeto
+Repositório público: https://github.com/laismontsil/fincontrol-dashboard
+
 ## Como abrir
-1. Extraia o ZIP.
-2. Abra `index.html` diretamente no navegador.
-3. O layout possui CSS local para manter a apresentação mesmo se o Tailwind CDN não carregar. Com internet, o Tailwind CSS também é carregado pelo CDN.
+1. Clone ou baixe este repositório.
+2. Abra o arquivo `index.html` no navegador.
+3. O layout possui CSS local e carrega Tailwind CSS pelo CDN.
 
 ## Arquivos
 - `index.html`: estrutura semântica da tela.
 - `style.css`: estilos complementares e regras responsivas.
 - `README.md`: instruções do projeto.
 
-## Observação
-Esta é uma interface demonstrativa, com dados fictícios e sem integração com banco de dados ou JavaScript, conforme o escopo da atividade.
-
-## Repositório público
-https://github.com/laismontsil/fincontrol-dashboard
+## Sobre
+Dashboard demonstrativo de controle financeiro, com dados fictícios e sem integração com banco de dados ou JavaScript, conforme o escopo da atividade.
